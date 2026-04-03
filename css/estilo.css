@@ -182,10 +182,10 @@ h2 {
     font-family: var(--titulos);
     font-size: clamp(1.6rem, 5vw, 2.5rem);
     font-weight: 700;
-    color: var(--cor-destaque-titulo);
+    color: var(--cor-destaque-titulos);
     margin-bottom: var(--espacamento-lg);
     text-align: center;
-    text-shadow: 0 0 10px rgba(0, 255, 136, 0.5), 2px 2px 4px var(--cor-destaque-vermelho);
+    text-shadow: 0 0 5px rgba(0, 255, 136, 0.5), 2px 2px 4px var(--cor-destaque-vermelho);
 }
 
 h3 {
@@ -334,7 +334,7 @@ details {
     background: var(--cor-fundo-card);
     border: 1px solid rgba(255, 255, 255, 0.1);
     border-radius: var(--radius-md);
-    padding: 0;
+    padding: 0.7rem;
     margin-bottom: var(--espacamento-md);
     transition: all 0.3s ease;
     overflow: hidden;
